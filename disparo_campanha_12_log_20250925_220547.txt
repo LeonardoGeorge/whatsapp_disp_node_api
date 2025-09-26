@@ -1,0 +1,82 @@
+﻿DISPARO CAMPAÑA 12 - RELATÓRIO
+Data: 25/09/2025 22:05:47
+Total de contatos: 9
+Enviadas: 0
+Falhas: 9
+Taxa de sucesso: 0%
+
+DETALHES:
+[
+    {
+        "error":  "O servidor remoto retornou um erro: (404) Não Localizado.",
+        "name":  "XXXX",
+        "timestamp":  "2025-09-25 22:04:42",
+        "phone":  "5511993748291",
+        "contactId":  162,
+        "status":  "failed"
+    },
+    {
+        "error":  "O servidor remoto retornou um erro: (404) Não Localizado.",
+        "name":  "XXXX",
+        "timestamp":  "2025-09-25 22:04:45",
+        "phone":  "5511988273649",
+        "contactId":  163,
+        "status":  "failed"
+    },
+    {
+        "error":  "O servidor remoto retornou um erro: (404) Não Localizado.",
+        "name":  "XXXX",
+        "timestamp":  "2025-09-25 22:04:58",
+        "phone":  "5511993188734",
+        "contactId":  164,
+        "status":  "failed"
+    },
+    {
+        "error":  "O servidor remoto retornou um erro: (404) Não Localizado.",
+        "name":  "XXXX",
+        "timestamp":  "2025-09-25 22:05:01",
+        "phone":  "5511997361829",
+        "contactId":  165,
+        "status":  "failed"
+    },
+    {
+        "error":  "O servidor remoto retornou um erro: (404) Não Localizado.",
+        "name":  "XXXX",
+        "timestamp":  "2025-09-25 22:05:14",
+        "phone":  "5511996251937",
+        "contactId":  166,
+        "status":  "failed"
+    },
+    {
+        "error":  "O servidor remoto retornou um erro: (404) Não Localizado.",
+        "name":  "XXXX",
+        "timestamp":  "2025-09-25 22:05:17",
+        "phone":  "5511988475625",
+        "contactId":  167,
+        "status":  "failed"
+    },
+    {
+        "error":  "O servidor remoto retornou um erro: (404) Não Localizado.",
+        "name":  "XXXX",
+        "timestamp":  "2025-09-25 22:05:30",
+        "phone":  "551199183742",
+        "contactId":  168,
+        "status":  "failed"
+    },
+    {
+        "error":  "O servidor remoto retornou um erro: (404) Não Localizado.",
+        "name":  "XXXX",
+        "timestamp":  "2025-09-25 22:05:33",
+        "phone":  "5511997263941",
+        "contactId":  169,
+        "status":  "failed"
+    },
+    {
+        "error":  "O servidor remoto retornou um erro: (404) Não Localizado.",
+        "name":  "XXXX",
+        "timestamp":  "2025-09-25 22:05:46",
+        "phone":  "5511988172536",
+        "contactId":  170,
+        "status":  "failed"
+    }
+]

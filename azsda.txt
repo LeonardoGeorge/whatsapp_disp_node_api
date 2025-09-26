@@ -1,0 +1,10 @@
+# Disparar campanha específica
+$campaignId = 12
+$body = @{ campaignId = $campaignId } | ConvertTo-Json
+
+try {
+    $response = Invoke-RestMethod -Uri "http://localhost:3000/api/campaigns/$campaignId/send" -Method POST -Body $body -ContentType "application/json"
+    Write-Host "✅ Disparo iniciado: $($response.message)" -ForegroundColor Green
+} catch {
+    Write-Host "❌ Erro ao disparar: $($_.Exception.Message)" -ForegroundColor Red
+}

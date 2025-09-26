@@ -1,0 +1,25 @@
+[0925/201814.904:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Feature xr-spatial-tracking's parameters are ignored.", source:  (0)
+[0925/201814.904:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'attribution-reporting'.", source:  (0)
+[0925/201814.904:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'bluetooth'.", source:  (0)
+[0925/201814.904:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'ch-save-data'.", source:  (0)
+[0925/201814.904:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'ch-viewport-height'.", source:  (0)
+[0925/201814.913:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'compute-pressure'.", source:  (0)
+[0925/201814.913:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'gamepad'.", source:  (0)
+[0925/201814.913:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'interest-cohort'.", source:  (0)
+[0925/201814.913:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'local-fonts'.", source:  (0)
+[0925/201814.913:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'private-state-token-issuance'.", source:  (0)
+[0925/201814.913:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'.", source:  (0)
+[0925/201814.915:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'.", source:  (0)
+[0925/201814.915:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'private-state-token-redemption'.", source:  (0)
+[0925/201814.915:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'unload'.", source:  (0)
+[0925/201814.915:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'window-management'.", source:  (0)
+[0925/201814.915:INFO:CONSOLE(0)] "Document-Policy HTTP header: Unrecognized document policy feature name include-js-call-stacks-in-crash-reports.", source: https://web.whatsapp.com/ (0)
+[0925/201814.933:WARNING:backend_impl.cc(1826)] Destroying invalid entry.
+[0925/201814.934:WARNING:backend_impl.cc(1826)] Destroying invalid entry.
+[0925/201814.941:WARNING:backend_impl.cc(1826)] Destroying invalid entry.
+[0925/201814.944:WARNING:backend_impl.cc(1826)] Destroying invalid entry.
+[0925/201814.944:WARNING:backend_impl.cc(1826)] Destroying invalid entry.
+[0925/201814.945:WARNING:backend_impl.cc(1826)] Destroying invalid entry.
+[0925/201814.945:WARNING:backend_impl.cc(1826)] Destroying invalid entry.
+[0925/201814.946:WARNING:backend_impl.cc(1826)] Destroying invalid entry.
+[0925/201814.985:WARNING:backend_impl.cc(1826)] Destroying invalid entry.

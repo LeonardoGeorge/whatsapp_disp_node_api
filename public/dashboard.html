@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Control Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+
+        .status {
+            padding: 20px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+
+        .active {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        .inactive {
+            background-color: #f44336;
+            color: white;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        #qrCode {
+            max-width: 200px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Painel de Controle WhatsApp</h1>
+
+        <div class="status" id="statusDisplay">
+            Status: Carregando...
+        </div>
+
+        <div>
+            <p>Controlado por: <strong id="controlledBy">Sistema</strong></p>
+            <p>Última atividade: <strong id="lastActivity">Nenhuma atividade registrada</strong></p>
+        </div>
+
+        <div id="qrContainer" style="display: none;">
+            <h3>Escanear QR Code</h3>
+            <img id="qrCode" src="" alt="QR Code">
+        </div>
+
+        <h2>Ações de Controle</h2>
+        <button id="toggleBtn">Alternar Controle WhatsApp</button>
+
+        <script>
+            // Função para buscar status do servidor
+            async function fetchStatus() {
+                try {
+                    const response = await fetch('/api/whatsapp-status');
+                    if (!response.ok) throw new Error('Erro na requisição');
+                    return await response.json();
+                } catch (error) {
+                    console.error('Erro:', error);
+                    return {
+                        isActive: false,
+                        lastActivity: null,
+                        controlledBy: "Sistema",
+                        error: true
+                    };
+                }
+            }
+
+            // Atualizar o dashboard com os dados
+            function updateDashboard(data) {
+                const statusDiv = document.getElementById('statusDisplay');
+
+                if (data.error) {
+                    statusDiv.className = 'status inactive';
+                    statusDiv.innerHTML = 'Status: Erro ao conectar com o servidor';
+                    return;
+                }
+
+                statusDiv.className = `status ${data.isActive ? 'active' : 'inactive'}`;
+                statusDiv.innerHTML = `Status: ${data.isActive ? 'ATIVO' : 'INATIVO'}`;
+
+                document.getElementById('controlledBy').textContent = data.controlledBy;
+                document.getElementById('lastActivity').textContent =
+                    data.lastActivity || 'Nenhuma atividade registrada';
+
+                if (data.qrCode) {
+                    document.getElementById('qrContainer').style.display = 'block';
+                    document.getElementById('qrCode').src = data.qrCode;
+                } else {
+                    document.getElementById('qrContainer').style.display = 'none';
+                }
+            }
+
+            // Função para alternar status
+            async function toggleStatus() {
+                try {
+                    const response = await fetch('/api/toggle-whatsapp', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' }
+                    });
+                    const data = await response.json();
+                    updateDashboard(data);
+                } catch (error) {
+                    console.error('Erro:', error);
+                    updateDashboard({ error: true });
+                }
+            }
+
+            // Configurar eventos
+            document.getElementById('toggleBtn').addEventListener('click', toggleStatus);
+
+            // Atualizar a cada 3 segundos
+            setInterval(async () => {
+                const status = await fetchStatus();
+                updateDashboard(status);
+            }, 3000);
+
+            // Carregar dados iniciais
+            fetchStatus().then(updateDashboard);
+        </script>
+    </div>
+</body>
+
+</html>

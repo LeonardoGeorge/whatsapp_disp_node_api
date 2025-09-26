@@ -1,0 +1,15 @@
+2025/09/25-19:05:18.640 4b88 Reusing MANIFEST C:\xampp\htdocs\send_mess\whatsapp_disp_node_api\storage\session-whatsapp-dispatcher\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/09/25-19:05:18.642 4b88 Recovering log #734
+2025/09/25-19:05:18.644 4b88 Reusing old log C:\xampp\htdocs\send_mess\whatsapp_disp_node_api\storage\session-whatsapp-dispatcher\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000734.log 
+2025/09/25-19:05:18.644 4b88 Delete type=2 #733
+2025/09/25-19:05:18.688 4f04 Level-0 table #739: started
+2025/09/25-19:05:18.718 4f04 Level-0 table #739: 3153 bytes OK
+2025/09/25-19:05:18.720 4f04 Delete type=0 #734
+2025/09/25-19:05:18.722 4f04 Manual compaction at level-0 from '\x00\x17\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x18\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/09/25-19:05:18.722 4f04 Manual compaction at level-1 from '\x00\x17\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x18\x00\x00\x00' @ 0 : 0; will stop at '\x00\x17\x00\x00\xc8\x11\x00w\x00o\x00r\x00k\x00e\x00r\x00_\x00w\x00a\x00m\x00_\x00e\x00v\x00e\x00n\x00t\x00s' @ 2990391 : 0
+2025/09/25-19:05:18.722 4f04 Compacting 1@1 + 1@2 files
+2025/09/25-19:05:18.751 4f04 Generated table #740@1: 9 keys, 400 bytes
+2025/09/25-19:05:18.751 4f04 Compacted 1@1 + 1@2 files => 400 bytes
+2025/09/25-19:05:18.752 4f04 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/25-19:05:18.753 4f04 Delete type=2 #739
+2025/09/25-19:05:18.754 4f04 Manual compaction at level-1 from '\x00\x17\x00\x00\xc8\x11\x00w\x00o\x00r\x00k\x00e\x00r\x00_\x00w\x00a\x00m\x00_\x00e\x00v\x00e\x00n\x00t\x00s' @ 2990391 : 0 .. '\x00\x18\x00\x00\x00' @ 0 : 0; will stop at (end)
